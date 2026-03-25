@@ -1,7 +1,7 @@
 // frontend/src/utils/emergency.js
 
 // ✅ Use relative path so it works on HF Spaces
-const API = "";
+const API = "https://vinay1975-crop-diagnosis.hf.space";
 
 /**
  * Save an emergency alert
