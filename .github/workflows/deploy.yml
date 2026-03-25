@@ -1,0 +1,44 @@
+name: Deploy to Hugging Face Spaces
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push to Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          cd /tmp
+          git clone https://vinay1975:$HF_TOKEN@huggingface.co/spaces/vinay1975/CROP_DIAGNOSIS hf_space
+          cd hf_space
+
+          # Copy files excluding large/binary files
+          rsync -av \
+            --exclude='node_modules' \
+            --exclude='.git' \
+            --exclude='backend/uploads' \
+            --exclude='*.jpg' \
+            --exclude='*.jpeg' \
+            --exclude='*.png' \
+            --exclude='*.exe' \
+            --exclude='*.h5' \
+            --exclude='*.pkl' \
+            --exclude='*.bin' \
+            --exclude='__pycache__' \
+            --exclude='.env' \
+            $GITHUB_WORKSPACE/ .
+
+          git config user.email "action@github.com"
+          git config user.name "GitHub Action"
+          git add .
+          git commit -m "Deploy from GitHub" || echo "Nothing to commit"
+          git push origin main --force

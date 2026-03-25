@@ -1,0 +1,192 @@
+{
+    "Tomato___Late_blight": {
+        "severity": "HIGH",
+        "treatment": "Apply Mancozeb or Chlorothalonil fungicide immediately. Remove infected leaves. Avoid overhead irrigation.",
+        "prevention": "Use resistant varieties. Ensure proper spacing for air circulation."
+    },
+    "Tomato___Early_blight": {
+        "severity": "MEDIUM",
+        "treatment": "Spray Copper-based fungicide every 7 days. Remove lower infected leaves.",
+        "prevention": "Rotate crops yearly. Avoid wetting foliage during irrigation."
+    },
+    "Tomato___Bacterial_spot": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Copper hydroxide spray. Remove and destroy infected plant parts.",
+        "prevention": "Use certified disease-free seeds. Avoid working in wet fields."
+    },
+    "Tomato___Leaf_Mold": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Chlorothalonil fungicide. Improve greenhouse ventilation.",
+        "prevention": "Maintain low humidity. Space plants properly for air flow."
+    },
+    "Tomato___Septoria_leaf_spot": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Mancozeb fungicide. Remove infected lower leaves immediately.",
+        "prevention": "Avoid overhead watering. Mulch around plants to prevent soil splash."
+    },
+    "Tomato___Spider_mites": {
+        "severity": "MEDIUM",
+        "treatment": "Spray Neem oil solution or Abamectin miticide every 5 days.",
+        "prevention": "Maintain adequate soil moisture. Avoid water stress on plants."
+    },
+    "Tomato___Target_Spot": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Azoxystrobin or Pyraclostrobin fungicide spray.",
+        "prevention": "Improve air circulation. Remove crop debris after harvest."
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+        "severity": "HIGH",
+        "treatment": "No cure. Remove infected plants immediately. Control whitefly vectors with Imidacloprid.",
+        "prevention": "Use virus-resistant varieties. Install yellow sticky traps for whiteflies."
+    },
+    "Tomato___Tomato_mosaic_virus": {
+        "severity": "HIGH",
+        "treatment": "No cure. Remove infected plants. Disinfect tools with bleach solution.",
+        "prevention": "Use virus-free seeds. Wash hands before handling plants."
+    },
+    "Tomato___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Potato___Early_blight": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Mancozeb or Chlorothalonil fungicide every 7-10 days.",
+        "prevention": "Plant certified disease-free seed tubers. Maintain proper nutrition."
+    },
+    "Potato___Late_blight": {
+        "severity": "HIGH",
+        "treatment": "Apply Metalaxyl or Cymoxanil fungicide immediately. Destroy infected plants.",
+        "prevention": "Use resistant varieties. Avoid excessive nitrogen fertilization."
+    },
+    "Potato___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Corn___Common_rust": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Propiconazole fungicide at first sign of rust pustules.",
+        "prevention": "Plant rust-resistant hybrids. Monitor fields weekly."
+    },
+    "Corn___Northern_Leaf_Blight": {
+        "severity": "HIGH",
+        "treatment": "Apply Azoxystrobin or Propiconazole fungicide spray.",
+        "prevention": "Use resistant varieties. Rotate crops with non-host plants."
+    },
+    "Corn___Cercospora_leaf_spot": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Strobilurin fungicide. Remove infected plant debris.",
+        "prevention": "Rotate crops. Use resistant hybrids in high-risk areas."
+    },
+    "Corn___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Apple___Apple_scab": {
+        "severity": "HIGH",
+        "treatment": "Apply Captan or Myclobutanil fungicide. Remove fallen infected leaves.",
+        "prevention": "Plant scab-resistant varieties. Prune trees for better air circulation."
+    },
+    "Apple___Black_rot": {
+        "severity": "HIGH",
+        "treatment": "Apply Captan fungicide. Remove mummified fruits and dead wood.",
+        "prevention": "Prune out dead wood. Clean up fallen fruit and leaves."
+    },
+    "Apple___Cedar_apple_rust": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Myclobutanil fungicide in spring during infection period.",
+        "prevention": "Remove nearby cedar trees if possible. Use resistant apple varieties."
+    },
+    "Apple___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Grape___Black_rot": {
+        "severity": "HIGH",
+        "treatment": "Apply Mancozeb or Myclobutanil fungicide. Remove mummified berries.",
+        "prevention": "Prune for good air circulation. Remove infected material promptly."
+    },
+    "Grape___Esca": {
+        "severity": "HIGH",
+        "treatment": "No effective chemical cure. Remove and destroy infected vines.",
+        "prevention": "Protect pruning wounds with fungicide paste. Use clean pruning tools."
+    },
+    "Grape___Leaf_blight": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Copper-based fungicide spray every 10-14 days.",
+        "prevention": "Improve air circulation through proper canopy management."
+    },
+    "Grape___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Blueberry___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Cherry___Powdery_mildew": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Sulfur or Potassium bicarbonate fungicide spray.",
+        "prevention": "Prune for good air circulation. Avoid excess nitrogen."
+    },
+    "Cherry___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Peach___Bacterial_spot": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Copper-based bactericide spray in early spring.",
+        "prevention": "Plant resistant varieties. Avoid overhead irrigation."
+    },
+    "Peach___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Pepper___Bacterial_spot": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Copper hydroxide spray. Remove infected leaves.",
+        "prevention": "Use disease-free seeds. Rotate crops annually."
+    },
+    "Pepper___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Raspberry___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Soybean___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Squash___Powdery_mildew": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Neem oil or Potassium bicarbonate spray every 7 days.",
+        "prevention": "Plant resistant varieties. Ensure good air circulation."
+    },
+    "Strawberry___Leaf_scorch": {
+        "severity": "MEDIUM",
+        "treatment": "Apply Captan fungicide. Remove infected leaves immediately.",
+        "prevention": "Use certified disease-free plants. Avoid overhead irrigation."
+    },
+    "Strawberry___healthy": {
+        "severity": "NONE",
+        "treatment": "No treatment needed. Plant is healthy!",
+        "prevention": "Continue good farming practices."
+    },
+    "Orange___Haunglongbing": {
+        "severity": "HIGH",
+        "treatment": "No cure. Remove infected trees immediately. Control psyllid vectors.",
+        "prevention": "Use certified disease-free trees. Monitor for psyllid insects regularly."
+    }
+}

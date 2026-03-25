@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+pillow
+numpy
+torch
+torchvision
+transformers
+matplotlib
+scipy
+requests
+gunicorn
+python-dotenv
+google-generativeai
+aiofiles
+tensorflow-cpu==2.13.0
