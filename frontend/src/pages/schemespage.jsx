@@ -7,7 +7,7 @@ const LANGUAGES = [
   { code: "kn-IN", label: "ಕನ್ನಡ" },
 ];
 
-const API_URL = "https://vinay1975-crop-diagnosis.hf.space";
+const API_URL = "http://localhost:8000";
 
 const QUICK_QUESTIONS = {
   "en-IN": ["What is PM-KISAN?", "Crop insurance scheme?", "Solar pump subsidy?", "Tractor loan?"],
