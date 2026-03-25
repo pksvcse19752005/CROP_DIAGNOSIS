@@ -22,6 +22,23 @@ Base.metadata.create_all(bind=engine)
 os.makedirs("uploads", exist_ok=True)
 
 app = FastAPI(title="🌾 GRAMVIKASH API", version="1.0.0")
+@app.on_event("startup")
+def startup_event():
+    print("🚀 Startup started")
+
+    try:
+        print("Checking files...")
+        print(os.listdir())
+
+        if os.path.exists("model"):
+            print("✅ Model folder found:", os.listdir("model"))
+        else:
+            print("❌ Model folder NOT found")
+
+        print("✅ Startup completed!")
+
+    except Exception as e:
+        print("❌ Startup error:", str(e))
 
 app.add_middleware(
     CORSMiddleware,
