@@ -12,3 +12,5 @@ gunicorn
 python-dotenv
 google-generativeai
 aiofiles
+transformers
+torch
