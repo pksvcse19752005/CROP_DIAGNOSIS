@@ -4,10 +4,10 @@ from PIL import Image
 import io, json, os
 from transformers import pipeline
 import torch
+from huggingface_hub import hf_hub_download
 
 # ── PATHS ──────────────────────────────────────────────────────────────────
 BASE_DIR   = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODEL_PATH = os.path.join(BASE_DIR, "model", "plant_disease_model.h5")
 CLASS_PATH = os.path.join(BASE_DIR, "model", "class_names.json")
 INFO_PATH  = os.path.join(BASE_DIR, "disease_info.json")
 
@@ -20,6 +20,19 @@ LEAF_KEYWORDS = [
     "orange", "lemon", "fig", "daisy", "dandelion",
     "sunflower", "tulip", "rose", "fern", "moss"
 ]
+
+# ── DOWNLOAD MODEL FROM HF HUB ─────────────────────────────────────────────
+MODEL_PATH = os.path.join(BASE_DIR, "model", "plant_disease_model.h5")
+
+if not os.path.exists(MODEL_PATH):
+    print("🔄 Downloading model from HF Hub...")
+    os.makedirs(os.path.join(BASE_DIR, "model"), exist_ok=True)
+    MODEL_PATH = hf_hub_download(
+        repo_id="vinay1975/crop-disease-model",   # ✅ Your HF model repo
+        filename="plant_disease_model.h5",
+        local_dir=os.path.join(BASE_DIR, "model")
+    )
+    print("✅ Model downloaded!")
 
 # ── LOAD MODELS ────────────────────────────────────────────────────────────
 print("🔄 Loading Google ViT leaf detector...")
@@ -64,7 +77,6 @@ def is_leaf_image(image_bytes):
 # ── STAGE 2 — MOBILENETV2 DISEASE PREDICTION ──────────────────────────────
 def predict_disease(image_bytes):
 
-    # Stage 1 — ViT checks if leaf
     if not is_leaf_image(image_bytes):
         return {
             "crop":       "Unknown",
@@ -77,7 +89,6 @@ def predict_disease(image_bytes):
             "is_leaf":    False
         }
 
-    # Stage 2 — MobileNetV2 disease prediction
     img       = Image.open(io.BytesIO(image_bytes)).convert("RGB")
     img       = img.resize((224, 224))
     arr       = np.array(img) / 255.0
