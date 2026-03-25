@@ -1,7 +1,7 @@
 // frontend/src/utils/diagnose.js
 
 // ✅ Use relative URL for HF Spaces deployment
-const API_URL = "const API = "https://vinay1975-crop-diagnosis.hf.space";";
+const API_URL = "const API = "https://vinay1975-crop-diagnosis.hf.space";
 
 /**
  * Send crop image for diagnosis
