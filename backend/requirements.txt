@@ -3,10 +3,8 @@ uvicorn
 sqlalchemy
 python-multipart
 pillow
-numpy
-torch>=2.4.0
-torchvision
-transformers>=4.40.0
+numpy<1.24
+tensorflow-cpu==2.13.0
 matplotlib
 scipy
 requests
@@ -14,4 +12,3 @@ gunicorn
 python-dotenv
 google-generativeai
 aiofiles
-tensorflow-cpu==2.13.0
