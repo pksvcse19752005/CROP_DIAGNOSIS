@@ -1,5 +1,17 @@
-const API = "http://localhost:8000";
+// frontend/src/utils/emergency.js
 
+// ✅ Use relative path so it works on HF Spaces
+const API = "";
+
+/**
+ * Save an emergency alert
+ * @param {Object} param0
+ * @param {string} param0.situation
+ * @param {string|number} param0.latitude
+ * @param {string|number} param0.longitude
+ * @param {string} param0.place
+ * @returns JSON response
+ */
 export async function saveEmergency({ situation, latitude, longitude, place }) {
     const params = new URLSearchParams({
         situation: situation || "Unknown",
@@ -16,6 +28,10 @@ export async function saveEmergency({ situation, latitude, longitude, place }) {
     return res.json();
 }
 
+/**
+ * Fetch all emergency alerts history
+ * @returns JSON array
+ */
 export async function getEmergencyHistory() {
     const res = await fetch(`${API}/emergency/history`);
     if (!res.ok) throw new Error("Failed to fetch history");
