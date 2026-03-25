@@ -1,5 +1,7 @@
 from fastapi import FastAPI, File, UploadFile, HTTPException, Depends, Body
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 from sqlalchemy.orm import Session
 import os, uuid
 from dotenv import load_dotenv
@@ -30,10 +32,6 @@ app.add_middleware(
 )
 
 # ── ROUTES ─────────────────────────────────────────────────────────────────
-
-@app.get("/")
-def root():
-    return {"status": "🌾 GRAMVIKASH API Running", "version": "1.0.0"}
 
 @app.get("/health")
 def health():
@@ -137,9 +135,18 @@ Farmer Question: {message}"""
     except Exception as e:
         print("Gemini error:", str(e))
         return {"reply": f"Error: {str(e)}"}
+
+# ── SERVE REACT FRONTEND ───────────────────────────────────────────────────
+# ✅ Must be at the BOTTOM — after all API routes!
+if os.path.exists("static"):
+    app.mount("/", StaticFiles(directory="static", html=True), name="static")
+
+    @app.get("/{full_path:path}")
+    def serve_react(full_path: str):
+        return FileResponse("static/index.html")
+
+# ── RUN ────────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
     import uvicorn
-    import os
-
-    port = int(os.environ.get("PORT", 8000))  # Render sets PORT automatically
+    port = int(os.environ.get("PORT", 7860))  # ✅ 7860 for HF Spaces
     uvicorn.run(app, host="0.0.0.0", port=port)
