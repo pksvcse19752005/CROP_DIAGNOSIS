@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:8000";
+const API = "https://vinay1975-crop-diagnosis.hf.space";
 
 export async function diagnoseCrop(imageFile) {
     const formData = new FormData();
