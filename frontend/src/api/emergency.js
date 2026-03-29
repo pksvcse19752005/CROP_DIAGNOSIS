@@ -1,4 +1,4 @@
-const API = "http://localhost:8000";
+const API = "https://vinay1975-crop-diagnosis.hf.space";
 
 export async function saveEmergency({ situation, latitude, longitude, place }) {
     const params = new URLSearchParams({
